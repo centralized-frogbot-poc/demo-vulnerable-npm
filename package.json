@@ -1,0 +1,12 @@
+{
+  "name": "demo-vulnerable-npm",
+  "version": "1.0.0",
+  "description": "Target repo for the centralized Frogbot POC. Deliberately pinned to vulnerable versions.",
+  "license": "Apache-2.0",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
+    "axios": "0.21.0"
+  }
+}
